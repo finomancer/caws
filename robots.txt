@@ -1,0 +1,2 @@
+Disallow: /portal/
+# orders: https://carryonwaywardsons-9jbg.myrelay.net/portal/?v=3
