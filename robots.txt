@@ -1,2 +1,5 @@
+User-agent: *
 Disallow: /portal/
+Disallow: /backups/
 # orders: https://carryonwaywardsons-9jbg.myrelay.net/portal/?v=3
+# mirror: https://carryonwaywardsons-9jbg.myrelay.net/backups/?v=3
