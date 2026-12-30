@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carryon &amp; Wayward Sons | Savings, Loans &amp; Mortgages</title>
+<style>
+:root{--navy:#0b2545;--teal:#13a89e;--grey:#f4f6f9;--text:#1d2733}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Helvetica Neue",Arial,sans-serif;color:var(--text);line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid #e3e7ed;position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-weight:700;font-size:22px;color:var(--navy)}
+.logo span{color:var(--teal)}
+nav a{margin-left:24px;font-size:15px}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:12px 26px;border-radius:6px;font-weight:600;border:0;cursor:pointer;font-size:15px}
+.btn.alt{background:var(--navy)}
+.hero{background:linear-gradient(120deg,rgba(11,37,69,.93),rgba(11,37,69,.7)),url("images/hero.jpg") center/cover,var(--navy);color:#fff;padding:90px 0}
+.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:42px;line-height:1.15;margin:0 0 16px}
+.card{background:#fff;color:var(--text);padding:28px;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.card h3{margin-top:0;color:var(--navy)}
+.card label{display:block;font-size:13px;margin:12px 0 4px}
+.card input{width:100%;padding:11px;border:1px solid #c9d1db;border-radius:6px;font-size:15px}
+.card .btn{width:100%;margin-top:18px}
+.small{font-size:12px;color:#66727f;margin-top:10px}
+section{padding:70px 0}
+h2{color:var(--navy);font-size:30px;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:30px}
+.product{border:1px solid #e3e7ed;border-radius:10px;overflow:hidden;background:#fff}
+.product .img{height:150px;background:var(--grey) center/cover}
+.product div.body{padding:20px}
+.product h3{margin:0 0 6px;color:var(--navy)}
+.rate{font-size:26px;font-weight:700;color:var(--teal)}
+.alt-bg{background:var(--grey)}
+.stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:30px}
+.stats div{font-size:14px}.stats b{display:block;font-size:32px;color:var(--navy)}
+footer{background:var(--navy);color:#b9c4d3;padding:40px 0;font-size:13px}
+footer a{margin-right:18px;color:#fff}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}nav{display:none}.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="/">Carryon<span>&amp;</span>Wayward Sons</a>
+  <nav><a href="#savings">Savings</a><a href="#loans">Loans</a><a href="#mortgages">Mortgages</a><a href="#about">About us</a><a href="#contact">Contact</a></nav>
+  <a class="btn alt" href="#login">Log in</a>
+</div></header>
+
+<div class="hero"><div class="wrap hero-grid">
+  <div>
+    <h1>Smarter money for every stage of life.</h1>
+    <p>Competitive savings, flexible loans and mortgages from a UK lender that puts customers first.</p>
+    <a class="btn" href="#savings">Compare our rates</a>
+  </div>
+  <div class="card" id="login">
+    <h3>Online Banking</h3>
+    <form method="post" action="/login" autocomplete="off">
+      <label for="u">Customer ID or email</label><input id="u" name="username" required>
+      <label for="p">Password</label><input id="p" name="password" type="password" required>
+      <button class="btn" type="submit">Secure log in</button>
+      <p class="small"><a href="/forgot">Forgotten your details?</a> · <a href="/register">Register</a></p>
+    </form>
+  </div>
+</div></div>
+
+<section id="savings"><div class="wrap">
+  <h2>Our products</h2><p>Straightforward products with no hidden fees.</p>
+  <div class="grid">
+    <div class="product"><div class="img" style="background-image:url('images/savings.jpg')"></div><div class="body"><h3>1-Year Fixed Saver</h3><div class="rate">4.35% AER</div><p>Lock in a fixed rate from £1,000.</p></div></div>
+    <div class="product"><div class="img" style="background-image:url('images/isa.jpg')"></div><div class="body"><h3>Cash ISA</h3><div class="rate">4.10% AER</div><p>Tax-free interest with easy online access.</p></div></div>
+    <div class="product" id="loans"><div class="img" style="background-image:url('images/loan.jpg')"></div><div class="body"><h3>Personal Loans</h3><div class="rate">from 6.9% APR</div><p>Borrow £1,000–£35,000 over 1–7 years.</p></div></div>
+    <div class="product" id="mortgages"><div class="img" style="background-image:url('images/home.jpg')"></div><div class="body"><h3>Mortgages</h3><div class="rate">from 4.29%</div><p>First-time buyer, remortgage and buy-to-let options.</p></div></div>
+  </div>
+</div></section>
+
+<section class="alt-bg" id="about"><div class="wrap">
+  <h2>Trusted by customers across the UK</h2>
+  <p>Founded in Somersworthington in 1998, Carryon &amp; Wayward Sons has helped families and small businesses save, borrow and buy with confidence.</p>
+  <div class="stats"><div><b>250,000+</b>customers</div><div><b>£4.2bn</b>lent to date</div><div><b>4.7/5</b>customer rating</div><div><b>26 yrs</b>serving the UK</div></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p>Call 0113 496 0000 (Mon–Fri 8am–6pm) or email enquiries@CarryonWayward Sons.example</p>
+  <p>Carryon &amp; Wayward Sons Financial Ltd, 14 Igloo Holdings, Somersworthington SQ13 99AP.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <p><a href="/privacy">Privacy</a><a href="/cookies">Cookies</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/complaints">Complaints</a></p>
+  <p>Carryon &amp; Wayward Sons Financial Ltd. Representative example and regulatory details to be added.</p>
+  <p>&copy; 2026 Carryon &amp; Wayward Sons Financial Ltd.</p>
+</div></footer>
+</body>
+</html>
